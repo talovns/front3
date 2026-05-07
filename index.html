@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заметки</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icons/favicon.ico" sizes="48x48" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#184e77">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="shell-header">
+        <div class="container shell-header__inner">
+            <h1>Заметки</h1>
+            <nav class="tabs" aria-label="Навигация по приложению">
+                <button id="home-btn" class="tab active" type="button" data-page="home">Главная</button>
+                <button id="about-btn" class="tab" type="button" data-page="about">О приложении</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-content" class="container shell-content" aria-live="polite"></main>
+
+    <footer class="container shell-footer">
+        <div class="push-controls">
+            <button id="enable-push" class="btn btn-success" type="button">Включить уведомления</button>
+            <button id="disable-push" class="btn btn-danger" type="button" hidden>Отключить уведомления</button>
+        </div>
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+</body>
+</html>

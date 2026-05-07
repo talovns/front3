@@ -1,0 +1,49 @@
+<section class="page page-home">
+    <h2 class="page-title">Главная</h2>
+
+    <div class="forms-grid">
+        <form id="note-form" class="note-form note-form--stacked">
+            <h3 class="note-form__title">Обычная заметка</h3>
+            <label class="sr-only" for="note-input">Текст заметки</label>
+            <input
+                id="note-input"
+                class="note-input"
+                type="text"
+                maxlength="200"
+                placeholder="Введите текст заметки"
+                required
+            >
+            <button class="btn" type="submit">Добавить</button>
+        </form>
+
+        <form id="reminder-form" class="note-form note-form--stacked">
+            <h3 class="note-form__title">Заметка с напоминанием</h3>
+            <label class="sr-only" for="reminder-text">Текст напоминания</label>
+            <input
+                id="reminder-text"
+                class="note-input"
+                type="text"
+                maxlength="200"
+                placeholder="Что нужно напомнить?"
+                required
+            >
+            <label class="sr-only" for="reminder-time">Дата и время напоминания</label>
+            <input
+                id="reminder-time"
+                class="note-input"
+                type="datetime-local"
+                required
+            >
+            <button class="btn btn-success" type="submit">Сохранить напоминание</button>
+        </form>
+    </div>
+
+    <section class="notes-section">
+        <div class="section-heading">
+            <h3>Список заметок</h3>
+        </div>
+
+        <p id="empty-state" class="empty-state" hidden>Пока нет ни одной заметки.</p>
+        <ul id="notes-list" class="notes-list"></ul>
+    </section>
+</section>

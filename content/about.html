@@ -1,0 +1,29 @@
+<section class="page page-about">
+    <h2 class="page-title">О приложении</h2>
+    <p class="page-lead">
+        Это учебное приложение для заметок. Оно объединяет локальное хранение задач,
+        WebSocket-обновления в реальном времени и push-уведомления через Service Worker.
+    </p>
+
+    <div class="about-grid">
+        <article class="about-card">
+            <h3>WebSocket</h3>
+            <p>Новые задачи рассылаются всем открытым вкладкам в реальном времени через Socket.IO.</p>
+        </article>
+
+        <article class="about-card">
+            <h3>Push</h3>
+            <p>После подписки браузер показывает системные уведомления даже когда вкладка неактивна.</p>
+        </article>
+
+        <article class="about-card">
+            <h3>Service Worker</h3>
+            <p>Кэширование App Shell сохранено, а обработчик <code>push</code> показывает уведомления с иконками.</p>
+        </article>
+
+        <article class="about-card">
+            <h3>Локальное хранение</h3>
+            <p>Список заметок по-прежнему хранится в <code>localStorage</code> и не пропадает после перезагрузки.</p>
+        </article>
+    </div>
+</section>
